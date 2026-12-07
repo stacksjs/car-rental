@@ -48,13 +48,13 @@
     "prepublishOnly": "bun run build"
   },
   "dependencies": {
-    "@babel/generator": "^7.29.1",
-    "@babel/traverse": "^7.29.0",
-    "better-dx": "^0.2.5"
+    "@babel/generator": "^7.29.17",
+    "@babel/traverse": "^7.29.17",
+    "better-dx": "^0.2.45"
   },
   "devDependencies": {
     "@stacksjs/cli": "workspace:*",
-    "better-dx": "^0.2.5",
+    "better-dx": "^0.2.45",
     "@stacksjs/path": "workspace:*",
     "@stacksjs/storage": "workspace:*"
   }
