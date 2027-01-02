@@ -51,15 +51,15 @@
     "prepublishOnly": "bun run build"
   },
   "dependencies": {
-    "@stacksjs/dnsx": "^0.2.2",
+    "@stacksjs/dnsx": "^0.2.3",
     "@stacksjs/ts-cloud": "^0.1.14"
   },
   "devDependencies": {
-    "@stacksjs/actions": "workspace:*",
+    "@stacksjs/actions": "workspace:*0.76.54",
     "better-dx": "^0.2.5",
-    "@stacksjs/error-handling": "workspace:*",
+    "@stacksjs/error-handling": "workspace:*0.76.54",
     "@stacksjs/path": "workspace:*",
-    "@stacksjs/storage": "workspace:*",
+    "@stacksjs/storage": "workspace:*0.76.54",
     "@stacksjs/strings": "workspace:*",
     "@stacksjs/whois": "workspace:*"
   }

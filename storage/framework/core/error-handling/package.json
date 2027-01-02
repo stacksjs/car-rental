@@ -47,14 +47,14 @@
     "prepublishOnly": "bun run build"
   },
   "dependencies": {
-    "ts-error-handling": "^0.1.1"
+    "ts-error-handling": "^0.1.5"
   },
   "devDependencies": {
     "@stacksjs/cli": "workspace:*",
-    "@stacksjs/config": "workspace:*",
+    "@stacksjs/config": "workspace:*0.76.54",
     "better-dx": "^0.2.5",
     "@stacksjs/path": "workspace:*",
-    "@stacksjs/types": "workspace:*",
-    "@stacksjs/validation": "workspace:*"
+    "@stacksjs/types": "workspace:*0.76.54",
+    "@stacksjs/validation": "workspace:*0.76.54"
   }
 }

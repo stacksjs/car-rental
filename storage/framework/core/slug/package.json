@@ -47,11 +47,11 @@
     "prepublishOnly": "bun run build"
   },
   "devDependencies": {
-    "@stacksjs/cli": "workspace:*",
-    "@stacksjs/database": "workspace:*",
-    "better-dx": "^0.2.5",
-    "@stacksjs/path": "workspace:*",
-    "@stacksjs/strings": "workspace:*",
-    "@stacksjs/utils": "workspace:*"
+    "@stacksjs/cli": "workspace:*0.76.54",
+    "@stacksjs/database": "workspace:*0.76.54",
+    "better-dx": "^0.2.47",
+    "@stacksjs/path": "workspace:*0.76.54",
+    "@stacksjs/strings": "workspace:*0.76.54",
+    "@stacksjs/utils": "workspace:*0.76.54"
   }
 }
